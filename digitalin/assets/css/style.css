@@ -1,0 +1,43 @@
+/* Menggunakan font Inter sebagai default */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc; /* slate-50 */
+    display: flex;
+    flex-direction: column; /* Mengatur item agar tersusun vertikal */
+    min-height: 100vh; /* Tinggi minimal adalah 100% tinggi viewport/layar */
+    margin: 0;
+}
+
+/* Membuat konten utama mengisi ruang yang tersedia */
+.content-wrapper {
+  flex-grow: 1; /* Bagian ini akan 'tumbuh' dan mendorong footer ke bawah */
+}
+
+/* Animasi fade-in untuk konten halaman */
+.fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Styling sidebar */
+.sidebar nav {
+    padding: 20px;
+}
+.sidebar ul li {
+    margin: 15px 0;
+}
+.sidebar ul li a {
+    font-weight: 500;
+}
+
+.footer {
+  /* Styling untuk footer Anda */
+  width: 100%;
+  padding: 20px 0;
+  text-align: center;
+  background-color: #f1f1f1; /* Contoh warna latar */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
